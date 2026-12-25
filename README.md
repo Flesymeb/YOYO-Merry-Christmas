@@ -2,13 +2,21 @@
 
 I gave GPT-6.3-Astra four photos of YOYO taken from different angles and asked it to recreate the character in Blender. Then I asked it to dress YOYO for Christmas.
 
-| 🍊 YOYO Citrus | 🎄 YOYO Christmas |
+## 🎄 YOYO Christmas
+
+| Christmas render | Christmas animation |
 | :---: | :---: |
-| **Four reference photos** | **Christmas render** |
-| <img src="images/reference.png" alt="Four views of YOYO in the original citrus outfit" width="360"> | <img src="images/christmas.jpg" alt="YOYO holding two snow globes beside a decorated Christmas tree" width="360"> |
-| **Blender reconstruction** | **Christmas makeover** |
-| <img src="images/citrus.gif" alt="The reconstructed YOYO Citrus model from different angles" width="360"> | <img src="images/christmas.gif" alt="A close-up of the snowman globe pulls back to reveal YOYO and the twinkling Christmas tree" width="360"> |
-| [Download Citrus (.blend)](https://raw.githubusercontent.com/Flesymeb/YOYO-Merry-Christmas/main/models/YOYO-Citrus.blend) | [Download Christmas (.blend)](https://raw.githubusercontent.com/Flesymeb/YOYO-Merry-Christmas/main/models/YOYO-Three-Hats.blend) |
+| <img src="images/christmas.jpg" alt="YOYO holding two snow globes beside a decorated Christmas tree" width="360"> | <img src="images/christmas.gif" alt="A close-up of the snowman globe pulls back to reveal YOYO and the twinkling Christmas tree" width="360"> |
+
+[Download Christmas (.blend)](https://raw.githubusercontent.com/Flesymeb/YOYO-Merry-Christmas/main/models/YOYO-Three-Hats.blend)
+
+## 🍊 YOYO Citrus
+
+| Four reference photos | Blender reconstruction |
+| :---: | :---: |
+| <img src="images/reference.png" alt="Four views of YOYO in the original citrus outfit" width="360"> | <img src="images/citrus.gif" alt="The reconstructed YOYO Citrus model from different angles" width="360"> |
+
+[Download Citrus (.blend)](https://raw.githubusercontent.com/Flesymeb/YOYO-Merry-Christmas/main/models/YOYO-Citrus.blend)
 
 ## Copyright and disclaimer
 
